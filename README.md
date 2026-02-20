@@ -39,5 +39,3 @@ Brief description.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:florenciapiovaroli@gmail.com)
 
 ---
-
-💡 *Open to remote bioinformatics opportunities worldwide*
